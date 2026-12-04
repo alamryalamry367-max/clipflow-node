@@ -29,6 +29,7 @@ app.get(['/tiktok-video-downloader/', '/tiktok-video-downloader.html'], (req, re
 });
 
 app.use(require('./vooxor-x/routes.cjs'));
+app.use(require('./vooxor-pinterest/routes.cjs'));
 app.use(express.static(PUBLIC, { maxAge: '1h' }));
 
 function isPrivateIp(ip) {

@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Pinterest Video Downloader | VOOXOR</title><meta name="description" content="Download a public Pinterest video Pin as MP4 with VOOXOR. Paste the full Pin link to save the video.">
+<meta name="description" content="Save public Pinterest videos as MP4. Copy a Pin link, save the available MP4.">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTUiIGZpbGw9IiMxYTE1MTkiLz48cGF0aCBkPSJtMTcgMTYgMTUgMzIgMTUtMzIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmNDQ0ZSIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4K"><style>:root{color-scheme:dark;--bg:#100d10;--panel:#1a1519;--edge:#403138;--paper:#fff3f3;--muted:#c6afb7;--red:#ff444e;--gutter:clamp(18px,5vw,64px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--paper);font:16px/1.55 system-ui,sans-serif}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}button,input,select{font:inherit}button,select,summary{cursor:pointer}button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #ff8590;outline-offset:3px}[hidden]{display:none!important}.shell{width:min(1170px,100%);padding-inline:var(--gutter);margin-inline:auto}.header{border-bottom:1px solid var(--edge);background:#140f13}.nav,.foot{display:flex;align-items:center;gap:22px;min-height:72px;flex-wrap:wrap}.nav nav{margin-left:auto;display:flex;gap:22px;color:var(--muted)}.brand{font-size:1.45rem;font-weight:950;letter-spacing:-.08em;white-space:nowrap}.brand b{color:var(--red)}select{color:var(--paper);background:var(--panel);border:1px solid var(--edge);padding:8px;border-radius:9px;font-size:.88rem}.hero{border-bottom:1px solid var(--edge);padding:30px 0 60px;background:radial-gradient(ellipse at 13% 62%,#49191f,transparent 60%),linear-gradient(135deg,#191114,#100d10)}.hero-grid{display:grid;grid-template-columns:1fr minmax(320px,1fr);gap:clamp(26px,6vw,70px);align-items:start;padding-top:38px}.crumb,.hint,.demo,.rights,.intro p,.steps p,.faq details p{color:var(--muted)}.crumb{font-size:.9rem}.pin{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#ae132a;color:#fff;font:italic 900 26px Georgia}.intro h1{margin:12px 0 16px;font-size:clamp(2.45rem,5vw,4.3rem);letter-spacing:-.065em;line-height:1.02}.intro p{max-width:34ch;margin:0}.panel,.steps article,.tools a,.faq details{background:var(--panel);border:1px solid var(--edge);border-radius:16px}.panel{margin:0;padding:clamp(15px,3.3vw,26px);box-shadow:0 20px 55px #08050880}.field{display:flex;gap:8px;background:#261e24;border:1px solid #57414b;border-radius:11px;padding:6px;margin:8px 0 12px}.field input{width:100%;min-width:0;background:transparent;border:none;padding:7px;color:var(--paper)}.field input::placeholder{color:#c6afb7}.field button,.demo button{padding:8px 12px;border-radius:8px;background:#332830;border:1px solid #58434e;color:var(--paper);white-space:nowrap}.cta{display:block;width:100%;text-align:center;border:0;border-radius:10px;padding:13px;background:var(--red);color:#120609;font-weight:850}.cta:hover{background:#ff6871;text-decoration:none}.hint,.demo{font-size:.86rem}.hint{margin:9px 0 0}.demo{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:15px;padding-top:13px;border-top:1px solid var(--edge)}#status{color:#ffb6bc;margin:9px 0 0}#result{margin-top:18px}video{width:100%;display:block;aspect-ratio:960/472;border-radius:10px;background:#090809}.result-info{display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:space-between;padding:10px 0;color:var(--muted);font-size:.88rem}.section{padding-block:38px}.section + .section{padding-top:12px}h2{font-size:clamp(1.55rem,3vw,2.1rem);line-height:1.2;letter-spacing:-.04em;margin:0 0 17px}.steps,.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.steps article{padding:16px}.steps h3{margin:7px 0 3px;font-size:1rem}.steps p{margin:0}.step-icon,.tool-icon{display:inline-grid;place-items:center;width:33px;height:33px;border-radius:9px;background:#331c24;color:#ff929a;font-size:1.15rem;font-weight:900;flex:none}.tools a{display:flex;gap:9px;align-items:center;padding:10px}.tools a:hover{border-color:#9b6974}.faq details{padding:12px 15px;margin-bottom:8px}.faq summary{font-weight:700}.faq details p{margin:8px 0 0}footer{border-top:1px solid var(--edge)}.foot{padding-block:12px;color:var(--muted)}.foot .brand{color:var(--paper)}
+@media(max-width:730px){.hero-grid{grid-template-columns:1fr;padding-top:18px}.nav{justify-content:space-between;gap:8px}.nav nav{order:3;width:100%;margin:0;padding:0 0 10px}.hero{padding:18px 0 32px}.intro h1{margin:8px 0}.steps{grid-template-columns:1fr}.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.section{padding-block:26px}}
+</style>
+<style>
+.hero .hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;max-width:640px;margin:12px auto 0}
+.hero .intro{text-align:center}.hero .intro h1{font-size:clamp(2rem,7vw,3.75rem);line-height:1.05;margin:12px auto}
+.hero .intro p{margin-inline:auto;max-width:38ch}
+.panel #tools{margin:12px 0 0}.panel #tools h2{font-size:1rem;margin:0 0 6px}
+.panel #tool-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.panel #tool-grid a{padding:6px;font-size:clamp(.68rem,2.6vw,.85rem);min-width:0;overflow-wrap:anywhere}
+.panel #tool-grid a[aria-current]{border-color:#b44251}
+.pin-guide h3{margin:1rem 0 .3rem}.pin-guide p{max-width:75ch}
+@media(max-width:600px){.nav{display:grid;grid-template-columns:1fr auto;gap:6px}.nav nav{grid-row:2;grid-column:1/-1}.nav select{grid-row:1;grid-column:2}}
+</style><style>.tool-icon{display:inline-grid;place-items:center;flex:0 0 22px;width:22px;height:22px}.tool-icon svg{display:block}</style><script defer src="/vooxor-x-assets/install.js"></script></head>
+<body>
+<header class="header"><div class="shell nav"><a class="brand" href="https://vooxor.com/" aria-label="VOOXOR home">VOO<b>X</b>OR</a><nav aria-label="On this page"><a href="#how" data-t="navHow">How it works</a><a href="#tools" data-t="navTools">Tools</a><a href="#faq">FAQ</a></nav><select id="language" aria-label="Language"><option value="en">English</option><option value="pt-BR">Português (BR)</option></select></div></header>
+<main>
+<section class="hero" id="download"><div class="shell">
+<a class="crumb" href="https://vooxor.com/">VOOXOR</a><span class="crumb"> / Pinterest</span>
+<div class="hero-grid"><div class="intro"><h1 data-t="title">Pinterest Video<br>Downloader</h1><p data-t="lead">Save public Pinterest videos as MP4. Paste a video Pin link to download the available quality.</p></div>
+<div class="panel"><form id="form" novalidate><label for="link" data-t="label">Pinterest link</label><div class="field"><input id="link" type="url" inputmode="url" autocomplete="off" placeholder="https://www.pinterest.com/pin/…" spellcheck="false"><button id="paste" type="button" data-t="paste">Paste</button></div><button class="cta" type="submit" data-t="get">Download video</button><section id="tools" aria-labelledby="tools-title"><h2 id="tools-title" data-t="toolsTitle">More VOOXOR Tools</h2><div id="tool-grid" class="tools"></div><p class="hint" data-t="pdfNote">Combine JPG, PNG and WebP images into one PDF.</p></section><p class="hint" data-t="hint">Supports public Pin links.</p><p id="status" role="status" aria-live="polite" hidden></p></form>
+
+
+</div></div></div></section>
+<section class="shell section pin-guide"><h2 data-t="guideTitle">Download Pinterest videos online</h2><p data-t="guideText">VOOXOR saves videos from public Pinterest Pins as MP4 when a compatible file is available. Open the video Pin, copy its full address and paste it into the downloader above.</p><h3 data-t="qualityTitle">Save Pinterest videos in MP4 or HD</h3><p data-t="qualityText">The available resolution depends on the original Pin. HD is only available when Pinterest provides a compatible HD version.</p><h3 data-t="deviceTitle">Download on Android, iPhone or PC</h3><p data-t="deviceText">On your phone, tap Share in Pinterest and copy the Pin link. On a computer, open the individual Pin and copy the address. After downloading, check Downloads or the Files app.</p></section>
+<section id="how" class="shell section"><h2 data-t="howTitle">How to download a Pinterest video</h2><div class="steps"><article><span aria-hidden="true" class="step-icon">↗</span><h3 data-t="step1">Copy the Pin link</h3><p data-t="step1text">Open a public video Pin in Pinterest. Tap Share, then Copy link.</p></article><article><span aria-hidden="true" class="step-icon">▤</span><h3 data-t="step2">Paste it into VOOXOR</h3><p data-t="step2text">Use the box at the top and select Download video.</p></article><article><span aria-hidden="true" class="step-icon">↓</span><h3 data-t="step3">Save your video</h3><p data-t="step3text">Save the MP4 when your browser starts the download.</p></article></div></section>
+<section id="faq" class="shell section faq"><h2 data-t="faqTitle">Frequently asked questions</h2>
+<details><summary data-t="q1">Which Pinterest links can I use?</summary><p data-t="a1">Use a public video Pin URL from pinterest.com/pin/. Private Pins, boards and image-only Pins are outside this video tool.</p></details>
+<details><summary data-t="q2">Why does the video quality vary?</summary><p data-t="a2">The download quality depends on the source video. </p></details>
+<details><summary data-t="q3">Where does the MP4 go on my phone?</summary><p data-t="a3">Check Downloads on Android. On iPhone, look in the Files app or choose Save to Files if prompted.</p></details>
+<details><summary data-t="q4">Do short links work?</summary><p data-t="a4">Open the short link in your browser and copy the full Pin URL.</p></details>
+<p class="rights" data-t="rights">Only save videos you own or have permission to download.</p></section>
+
+<section class="shell" style="padding-block:12px">
+  <button id="install" class="cta" type="button" data-t="installApp">Install VOOXOR</button>
+  <p id="install-help" class="hint" hidden data-t="installHelp">Open your browser menu and choose Install app or Add to Home Screen, if available.</p>
+</section>
+<dialog id="install-dialog" aria-labelledby="install-title" style="max-width:min(90vw,380px);background:#21191f;color:#fff;border:1px solid #79515c;border-radius:16px;padding:20px">
+  <h2 id="install-title" data-t="installTitle">Install VOOXOR for next time?</h2>
+  <button class="cta" type="button" data-yes data-t="installApp">Install VOOXOR</button>
+  <button type="button" data-later data-t="installLater">Later</button>
+</dialog>
+</main><footer><div class="shell foot"><a class="brand" href="https://vooxor.com/">VOO<b>X</b>OR</a><a href="#download" data-t="back">Back to downloader</a><a href="https://vooxor.com/privacy" data-t="privacy">Privacy</a><a href="https://vooxor.com/terms" data-t="terms">Terms</a><a href="https://vooxor.com/dmca">DMCA</a></div></footer>
+<script>const byId = id => document.getElementById(id);
+const form = byId('form');
+const input = byId('link');
+
+const status = byId('status');
+const language = byId('language');
+const pt = {
+ installApp:'Instalar VOOXOR',
+ installTitle:'Quer instalar o VOOXOR para a próxima vez?',
+ installLater:'Mais tarde',
+ installHelp:'Abra o menu do navegador e selecione Instalar aplicativo ou Adicionar à tela inicial, se disponível.',
+guideTitle:"Baixe vídeos do Pinterest online",
+guideText:"O VOOXOR salva vídeos de Pins públicos em MP4 quando há um arquivo compatível. Abra o Pin de vídeo, copie o endereço completo e cole no campo acima.",
+qualityTitle:"Salve vídeos do Pinterest em MP4 ou HD",
+qualityText:"A resolução depende do Pin original. A opção HD depende da disponibilidade de uma versão compatível no Pinterest.",
+deviceTitle:"Baixe no Android, iPhone ou computador",
+deviceText:"No celular, toque em Compartilhar e copie o link do Pin. No computador, abra o Pin e copie o endereço. Depois de baixar, procure o MP4 em Downloads ou no app Arquivos.",
+pdfNote:"Combine imagens JPG, PNG e WebP em um PDF.",
+
+ navHow:'Como funciona',navTools:'Ferramentas',title:'Baixar vídeos do Pinterest',
+ lead:'Salve vídeos públicos do Pinterest em MP4. Cole o link do Pin, baixe na qualidade disponível.',
+ label:'Link do Pinterest',paste:'Colar',get:'Baixar vídeo',hint:'Aceita links públicos de Pins.',
+ demoNote:'Modo de revisão · use o vídeo de exemplo.',demo:'Testar exemplo',sampleTitle:'Falésias à beira-mar · exemplo',
+ download:'Baixar MP4 de exemplo',howTitle:'Como baixar um vídeo do Pinterest',step1:'Copie o link do Pin',
+ step1text:'Abra um Pin de vídeo público. Toque em Compartilhar e depois em Copiar link.',
+ step2:'Cole no VOOXOR',step2text:'Cole o link no campo acima e selecione Baixar vídeo.',
+ step3:'Salve o vídeo',step3text:'Baixe o MP4 na qualidade disponível.',
+ toolsTitle:'Mais ferramentas do VOOXOR',faqTitle:'Perguntas frequentes',q1:'Quais links posso usar?',
+ a1:'Use um link público de vídeo de pinterest.com/pin/. A ferramenta é para vídeos de Pins públicos.',
+ q2:'Por que a qualidade varia?',a2:'A qualidade depende do vídeo original. ',
+ q3:'Onde encontro o MP4 no celular?',a3:'Veja Downloads no Android. No iPhone, use o app Arquivos ou selecione Salvar em Arquivos.',
+ q4:'Links curtos funcionam?',a4:'Abra o link curto no navegador e copie a URL completa do Pin.',
+ rights:'Salve apenas vídeos que você possui ou tem permissão para baixar.',
+ back:'Voltar à ferramenta',privacy:'Privacidade',terms:'Termos'
+};
+const strings = {
+ en:{invalid:'Use the full public video Pin link. If your link starts with pin.it, open it first and copy the full address.',review:'Pinterest processing is pending integration. ',clipboard:'Paste the link manually if clipboard access is unavailable.'},
+ 'pt-BR':{invalid:'Use o link completo de um Pin de vídeo público. Se começar com pin.it, abra o link primeiro e copie o endereço completo.',review:'O processamento do Pinterest está em integração. ',clipboard:'Cole o link manualmente se a área de transferência estiver indisponível.'}
+};
+const original = new Map([...document.querySelectorAll('[data-t]')].map(el => [el, el.textContent]));
+let statusKey;
+function announce(key) {
+ statusKey = key;
+ status.hidden = !key;
+ status.textContent = key ? strings[language.value][key] : '';
+}
+function localize() {
+ document.documentElement.lang = language.value;
+ for (const [el, label] of original) el.textContent = language.value === 'en' ? label : pt[el.dataset.t];
+ document.title = document.querySelector('h1').textContent + ' | VOOXOR';
+ byId('pdf-label').textContent = language.value === 'en' ? 'Image to PDF' : 'Imagem para PDF';
+ announce(statusKey);
+}
+const icons = {"Pinterest": "<circle cx=\"12\" cy=\"12\" r=\"12\" fill=\"#e60023\"/><path fill=\"#fff\" d=\"M10 17l-1 4c-.2.9-.7 1.8-1.1 2.4-.1-.9-.3-2.2-.1-3.2l2-8.2s-.5-.9-.5-2c0-1.8.9-3 2-3 1 0 1.4.7 1.4 1.5 0 .9-.6 2.3-.9 3.6-.3 1.1.5 2 1.6 2 1.9 0 3.2-2.3 3.2-5 0-2.1-1.5-3.7-4-3.7-2.9 0-4.7 2.2-4.7 4.5 0 .8.3 1.6.7 2 .2.2.2.3.1.5l-.2.9c0 .3-.2.3-.4.2-1.5-.6-2.2-2.1-2.2-3.9 0-2.9 2.5-6.4 7.1-6.4 3.8 0 6.2 2.8 6.2 5.6 0 3.8-2.1 6.7-5.3 6.7-1.1 0-2.1-.5-2.5-1z\"/>", "Facebook": "<circle cx=\"12\" cy=\"12\" r=\"12\" fill=\"#1877f2\"/><path fill=\"#fff\" d=\"M13.8 24V14.6h3.1l.5-3.6h-3.6V8.7c0-1 .3-1.8 1.8-1.8h1.9V3.7c-.3 0-1.4-.2-2.7-.2-2.8 0-4.7 1.7-4.7 4.8V11H7v3.6h3.1V24z\"/>", "Instagram": "<rect width=\"24\" height=\"24\" rx=\"6\" fill=\"#c13584\"/><g fill=\"none\" stroke=\"#fff\" stroke-width=\"1.6\"><rect x=\"4.3\" y=\"4.3\" width=\"15.4\" height=\"15.4\" rx=\"4.1\"/><circle cx=\"12\" cy=\"12\" r=\"3.6\"/></g><circle cx=\"16.9\" cy=\"7.2\" r=\"1\" fill=\"#fff\"/>", "TikTok": "<rect width=\"24\" height=\"24\" rx=\"5\" fill=\"#111\"/><path fill=\"#25f4ee\" transform=\"translate(-.65 .5)\" d=\"M13 3h3a4 4 0 004 4v3a7 7 0 01-4-1.2V16a5 5 0 11-5-5v3a2 2 0 102 2z\"/><path fill=\"#fe2c55\" transform=\"translate(.6 -.25)\" d=\"M13 3h3a4 4 0 004 4v3a7 7 0 01-4-1.2V16a5 5 0 11-5-5v3a2 2 0 102 2z\"/><path fill=\"#fff\" d=\"M13 3h3a4 4 0 004 4v3a7 7 0 01-4-1.2V16a5 5 0 11-5-5v3a2 2 0 102 2z\"/>", "Snapchat": "<rect width=\"24\" height=\"24\" rx=\"5\" fill=\"#fffc00\"/><path fill=\"#fff\" stroke=\"#111\" stroke-linejoin=\"round\" d=\"M12 4.6c3 0 4.6 2.4 4.6 4.8l-.1 2 1.5-.5c1-.2 1.4.6.6 1.2l-1.9 1c.7 1.5 2.2 2.5 3.4 2.7-.1.8-1.6 1-2.5 1.1l-.4 1.1c-1.5-.3-2-.1-3 .6a3.7 3.7 0 0 1-4.4 0c-1-.7-1.5-.9-3-.6l-.4-1.1c-.9-.1-2.4-.3-2.5-1.1 1.2-.2 2.7-1.2 3.4-2.7l-1.9-1c-.8-.6-.4-1.4.6-1.2l1.5.5-.1-2C7.4 7 9 4.6 12 4.6z\"/>", "X / Twitter": "<rect width=\"24\" height=\"24\" rx=\"5\" fill=\"#111\"/><path fill=\"#fff\" transform=\"translate(3 3) scale(.75)\" d=\"M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.64 7.584H.47l8.6-9.835L0 1.154h7.594l5.243 6.932zm-1.29 19.492h2.039L6.488 3.24H4.3z\"/>", "Image to PDF": "<path fill=\"#f44355\" d=\"M5 1h9l5 5v17H5z\"/><path fill=\"#ffacb5\" d=\"M14 1v5h5z\"/><text x=\"12\" y=\"16\" fill=\"#fff\" font-size=\"6.3\" font-family=\"sans-serif\" font-weight=\"700\" text-anchor=\"middle\">PDF</text>"};
+const tools = [
+ ['Pinterest','pinterest-video-downloader'],
+ ['TikTok','tiktok-video-downloader'],
+ ['Instagram','instagram-video-downloader'],
+ ['Facebook','facebook-video-downloader'],
+ ['Snapchat','snapchat-video-downloader'],
+ ['X / Twitter','x-video-downloader'],
+ ['Image to PDF','image-to-pdf/']
+];
+for (const [name,path] of tools) {
+ const a = document.createElement('a');
+ a.href = name === 'Pinterest' ? '/pinterest-video-downloader' : 'https://vooxor.com/' + path;
+ if (name === 'Pinterest') a.setAttribute('aria-current','page');
+ const mark = document.createElement('span');
+ mark.className = 'tool-icon';
+ mark.setAttribute('aria-hidden','true');
+ mark.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" focusable="false">' + icons[name] + '</svg>';
+ const label = document.createElement('span');
+ label.textContent = name;
+ if (name === 'Image to PDF') label.id = 'pdf-label';
+ a.append(mark,label);
+ byId('tool-grid').append(a);
+}
+const messages = {
+ en: {busy:'Preparing your MP4…', failed:'Download unavailable. Check that this is a public video Pin and try again.', done:'MP4 sent to your browser.'},
+ 'pt-BR': {busy:'Preparando seu MP4…', failed:'Não foi possível baixar. Confira se o Pin de vídeo é público.', done:'MP4 enviado ao navegador.'}
+};
+for (const [lang, labels] of Object.entries(messages)) Object.assign(strings[lang], labels);
+let busy = false;
+form.addEventListener('submit', async event => {
+ event.preventDefault();
+ if (busy) return;
+ input.blur();
+ busy = true;
+ const button = form.querySelector('[type="submit"]') || form.querySelector('button:not(#paste)');
+ if (button) button.disabled = true;
+ announce('busy');
+ try {
+   const query = new URLSearchParams({url:input.value.trim()});
+   const response = await fetch('/api/vooxor-pinterest/download?' + query);
+   if (response.status === 400) { announce('invalid'); input.blur(); return; }
+   if (!response.ok || response.headers.get('content-type') !== 'video/mp4') throw Error();
+   const object = URL.createObjectURL(await response.blob());
+   const link = document.createElement('a');
+   link.href = object;
+   link.download = response.headers.get('content-disposition')?.match(/filename="(pinterest-[0-9]+[.]mp4)"/)?.[1] || 'pinterest-video.mp4';
+   document.body.append(link); link.click(); link.remove();
+   setTimeout(() => URL.revokeObjectURL(object), 30000);
+   announce('done');
+   setTimeout(() => window.dispatchEvent(new Event('vooxor-video-ready')), 700);
+ } catch { announce('failed'); }
+ finally { busy = false; if (button) button.disabled = false; }
+});
+byId('paste').addEventListener('click', async () => {
+ try {
+  if (!navigator.clipboard) throw Error('Clipboard unavailable');
+  input.value = (await navigator.clipboard.readText()).trim();
+  announce();
+ } catch { announce('clipboard'); }
+ input.blur();
+});
+language.addEventListener('change', localize);
+</script>
+</body></html>
