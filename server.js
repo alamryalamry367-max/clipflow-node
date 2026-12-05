@@ -6,6 +6,23 @@ const { URL } = require('url');
 const { spawn } = require('child_process');
 
 const app = express();
+
+app.use((req, res, next) => {
+  const path = req.path.replace(/\/$/, '');
+  if (path === '/robots.txt' || path === '/ur/tiktok-video-downloader') {
+    res.once('finish', () => {
+      console.log('[crawl-request]', JSON.stringify({
+        time: new Date().toISOString(),
+        method: req.method,
+        path,
+        status: res.statusCode,
+        userAgent: req.get('user-agent') || ''
+      }));
+    });
+  }
+  next();
+});
+
 const PORT = process.env.PORT || 3000;
 const PUBLIC = path.join(__dirname, 'public');
 
