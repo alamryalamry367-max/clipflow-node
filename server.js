@@ -376,40 +376,56 @@ app.get('/download', async (req, res) => {
     const platform = detectPlatform(url);
 
     if (platform === 'tiktok') {
-      const resolved = await resolveTikTokViaSSSTik(url);
+      try {
+        const resolved = await resolveTikTokViaSSSTik(url);
 
-      const upstream = await fetch(resolved.videoUrl, {
-        headers: {
-          'User-Agent': 'Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/150.0.0.0 Mobile Safari/537.36',
-          'Referer': 'https://ssstik.io/'
-        },
-        signal: AbortSignal.timeout(60000)
-      });
+        const upstream = await fetch(resolved.videoUrl, {
+          headers: {
+            'User-Agent': 'Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/150.0.0.0 Mobile Safari/537.36',
+            'Referer': 'https://ssstik.io/'
+          },
+          signal: AbortSignal.timeout(60000)
+        });
 
-      if (!upstream.ok || !upstream.body) {
-        throw new Error(`TikTok video provider returned HTTP ${upstream.status}.`);
+        if (!upstream.ok || !upstream.body) {
+          throw new Error(`TikTok video provider returned HTTP ${upstream.status}.`);
+        }
+
+        res.setHeader('Content-Type', 'video/mp4');
+        res.setHeader(
+          'Content-Disposition',
+          'attachment; filename="clipflow-tiktok.mp4"'
+        );
+
+        if (upstream.headers.get('content-length')) {
+          res.setHeader('Content-Length', upstream.headers.get('content-length'));
+        }
+
+        for await (const chunk of upstream.body) {
+          if (res.destroyed) break;
+          res.write(Buffer.from(chunk));
+        }
+
+        if (!res.destroyed) {
+          res.end();
+        }
+
+        return;
+      } catch (err) {
+        if (res.headersSent || res.destroyed) {
+          if (!res.destroyed) res.destroy(err);
+          return;
+        }
+
+        res.removeHeader('Content-Length');
+        res.removeHeader('Content-Disposition');
+        res.removeHeader('Content-Type');
+
+        console.warn(
+          '[TikTok] SSSTik failed; switching to yt-dlp:',
+          err.message
+        );
       }
-
-      res.setHeader('Content-Type', 'video/mp4');
-      res.setHeader(
-        'Content-Disposition',
-        'attachment; filename="clipflow-tiktok.mp4"'
-      );
-
-      if (upstream.headers.get('content-length')) {
-        res.setHeader('Content-Length', upstream.headers.get('content-length'));
-      }
-
-      for await (const chunk of upstream.body) {
-        if (res.destroyed) break;
-        res.write(Buffer.from(chunk));
-      }
-
-      if (!res.destroyed) {
-        res.end();
-      }
-
-      return;
     }
 
     const safeName =
